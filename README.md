@@ -3,14 +3,61 @@
 **What can you finish for $0?** Real tasks, screenshots and files you can check. [Suggest a test or report a change](https://github.com/wzhang35/free-until/issues/new).
 
 <a name="001"></a>
+<a name="001--can-i-change-one-word-in-a-pdf-for-free"></a>
 
-## 001 · Can I change one word in a PDF for free?
+## 001 · “Free” PDF editors — free until you hit Download?
 
-**[Sejda](https://www.sejda.com/pdf-editor) let me change the original text for $0.** Upload a PDF with selectable text, choose **Text**, click the line, edit, then **Apply changes → Download**. No sign-in, trial or visible watermark in my test. [3 free tasks per hour](001/sejda-start.png).
+I checked **11 Google results** for “free PDF editor” to change one word in a [meeting notice][source]. Smallpdf and Sejda both let me change Friday to Monday. At **Download**, [Smallpdf offered a 7-day Pro trial](001/smallpdf-download.png). On Sejda, [I got the PDF for $0](001/sejda-download.png) without signing in.
 
-I checked 11 Google results for “free PDF editor” and got **5 downloads**. Four were free without signing in. I signed in for Canva. [Save the 8-tool guide](001/results.png).
+![Free until you hit Download? Smallpdf offered a trial. Sejda gave me the file without sign-in and lists 3 free tasks per hour. PDF House disclosed a subscription before upload, Canva asked me to sign in when I picked the file, and iLovePDF marked Edit as Premium.](001/free-until.png)
 
-![Are “free” PDF editors really free? I checked 11 Google results to change Friday to Monday. Sejda, PDFescape, SimplePDF and iLovePDF let me download without paying or signing in. I signed in for Canva. All five PDFs showed Monday, but the SimplePDF and iLovePDF overlays left Friday searchable.](001/word-check.png)
+**To fix a typo for $0**, open [Sejda](https://www.sejda.com/pdf-editor), upload a PDF with selectable text and choose **Text**. Click the line, edit it, then **Apply changes → Download**. I saw no watermark. The [upload page](001/sejda-start.png) lists 3 tasks per hour and up to 200 pages or 50 MB.
+
+### Where did the free option end?
+
+I got **4 downloads without paying or signing in** and **1 after signing in**. I stopped at a subscription notice on one site and a trial offer on another. Four other tests were inconclusive. [Compare the five downloaded PDFs](#001-results) · [Save the 8-tool guide](001/results.png)
+
+| Editor | When | What happened in my test |
+| --- | --- | --- |
+| [PDF House](https://pdfhouse.com/pdf-to-edit) | Before upload | The site said [downloads require a subscription](001/pdfhouse-terms.png). I stopped before uploading. |
+| [Canva](https://www.canva.com/pdf-editor/) | File selection | I had to [sign in](001/canva-signin.png). I downloaded via **PDF → Digital** without a payment prompt. I couldn't verify the account tier. |
+| [iLovePDF](https://www.ilovepdf.com/edit-pdf) | Editing existing text | **Edit** was marked Premium on retry. I could cover the word in [Annotate](001/ilovepdf-edit.png) and [download for $0](001/ilovepdf-download.png) without signing in. |
+| [Smallpdf](https://smallpdf.com/edit-pdf) | Download | The [free editor](001/smallpdf-start.png) marked [Edit Text with a crown](001/smallpdf-before.png). I could [change the word](001/smallpdf-edit.png). I stopped at the [7-day Pro trial offer](001/smallpdf-download.png). |
+| [Sejda](https://www.sejda.com/pdf-editor) | Download | **$0, no sign-in** for a [direct text edit](001/sejda-edit.png). The site lists [3 free tasks per hour](001/sejda-start.png). |
+| [PDFescape](https://www.pdfescape.com/) | Download | **$0, no sign-in** using [Whiteout](001/pdfescape-whiteout.png) and adding text by hand. |
+| [SimplePDF](https://simplepdf.com/) | Download | **$0, no sign-in** using [new text on a white background](001/simplepdf-edit.png) to cover the old word. |
+
+<details>
+<summary>See the edit and the download screens side by side</summary>
+
+![The same edit in two editors. Smallpdf showed a trial offer when I clicked Download. Sejda gave me the file.](001/proof.png)
+
+</details>
+
+<details>
+<summary>Four inconclusive tests · Adobe Acrobat, pdfFiller, Lumin and Xodo</summary>
+
+**Adobe Acrobat** says [its free online editor can annotate but cannot change existing body text](001/adobe-faq.png). [Adobe’s FAQ on accounts](https://www.adobe.com/acrobat/online/pdf-editor.html#:~:text=Do%20I%20need%20an%20Adobe%20account) says downloading an annotated PDF requires sign-in.
+
+I saw [“Something went wrong”](001/adobe-error.png) after selecting the file as a guest. After the Google sign-in flow, I got the same error opening Acrobat without a file. I couldn’t verify export or determine the cause.
+
+I didn't count loading screens as paywalls. The last column lists published terms I couldn't verify with this PDF.
+
+| Editor | Where I got stuck | What the provider says |
+| --- | --- | --- |
+| [pdfFiller](https://edit-pdf.pdffiller.com/) | I [uploaded the file](001/pdffiller-start.png) and [changed the word](001/pdffiller-edit.png). Download showed [“Working on it”](001/pdffiller-export.png). | Eligible users can try it for a limited time. [No permanent free plan.](https://blog.pdffiller.com/pdffiller-free-version/) |
+| [Lumin](https://www.luminpdf.com/pdf-editor) | I chose the file on the [upload screen](001/lumin-start.png) and reached a [loading screen](001/lumin-loading.png). | The free plan allows [3 documents per month](https://help.luminpdf.com/en/articles/12853624-key-things-to-know-about-lumin-s-pricing) across downloads, printing and external sharing. |
+| [Xodo](https://xodo.com/pdf-editor) | [The filename appeared](001/xodo-start.png), but the page didn't render and Download stayed disabled. | [1 free file per day](https://xodo.com/pdf-editor#:~:text=You%20can%20edit%20and%20download%20one%20file). Xodo lists advanced text editing as a premium feature. |
+
+</details>
+
+<a name="001-results"></a>
+
+## 001 · What was in the five downloaded PDFs?
+
+I changed **Friday** to **Monday** in the same PDF using five editors. Every download showed **Monday**. I could still find **Friday** in my SimplePDF and iLovePDF files.
+
+![Five PDF downloads side by side. Sejda, Canva and PDFescape returned Monday only. SimplePDF with a white background and iLovePDF in Annotate mode showed Monday but retained Friday in the extracted text.](001/word-check.png)
 
 ### Can you find Friday?
 
@@ -26,7 +73,7 @@ Download the [SimplePDF version][overlay] and the [Sejda version][direct]. Open 
 | [iLovePDF](https://www.ilovepdf.com/edit-pdf) | Used [Annotate](001/ilovepdf-before.png) to add [a white box and new text](001/ilovepdf-edit.png), then [downloaded](001/ilovepdf-download.png). The separate [Edit mode kept loading](001/ilovepdf-loading.png). On a retry, its tooltip said “Premium feature.” | [Friday and Monday][annotated] |
 | [Canva](https://www.canva.com/pdf-editor/) | Got a [sign-in prompt](001/canva-signin.png) after [choosing the file](001/canva-start.png). After signing in, I edited the imported text directly. | [Monday only, new line][canva] |
 
-### What changed after sign-in?
+### Two things to check if you use Canva
 
 **Canva suggested PNG for a PDF I’d just edited.** I chose **Download → PDF → Digital**. I got the file without a payment or trial prompt. I couldn't confirm this account was on the standard Free plan.
 
@@ -40,27 +87,6 @@ Download the [SimplePDF version][overlay] and the [Sejda version][direct]. Open 
 
 </details>
 
-**Adobe Acrobat** says [its free online editor can annotate but cannot change existing body text](001/adobe-faq.png). [Adobe’s FAQ on accounts](https://www.adobe.com/acrobat/online/pdf-editor.html#:~:text=Do%20I%20need%20an%20Adobe%20account) says downloading an annotated PDF requires sign-in.
-
-I saw [“Something went wrong”](001/adobe-error.png) after selecting the file as a guest. After the Google sign-in flow, I got the same error opening Acrobat without a file. I couldn’t verify export or determine the cause.
-
-### When did I see a trial or subscription?
-
-* **[Smallpdf](https://smallpdf.com/edit-pdf)** advertised a [free editor](001/smallpdf-start.png) and marked [Edit Text with a crown](001/smallpdf-before.png). I could [change Friday to Monday](001/smallpdf-edit.png). Download opened a [7-day Pro trial offer](001/smallpdf-download.png). I stopped there.
-* **[PDF House](https://pdfhouse.com/pdf-to-edit)** showed [a subscription requirement for downloads](001/pdfhouse-terms.png) before upload. I stopped before sending the file.
-
-![The same edit in two editors. Smallpdf showed a trial offer when I clicked Download. Sejda gave me the file.](001/proof.png)
-
-### Three more editors I couldn't finish testing
-
-I didn't count loading screens as paywalls. The last column lists published terms I couldn't verify with this PDF.
-
-| Editor | Where I got stuck | What the provider says |
-| --- | --- | --- |
-| [pdfFiller](https://edit-pdf.pdffiller.com/) | I [uploaded the file](001/pdffiller-start.png) and [changed the word](001/pdffiller-edit.png). Download showed [“Working on it”](001/pdffiller-export.png). | Eligible users can try it for a limited time. [No permanent free plan.](https://blog.pdffiller.com/pdffiller-free-version/) |
-| [Lumin](https://www.luminpdf.com/pdf-editor) | I chose the file on the [upload screen](001/lumin-start.png) and reached a [loading screen](001/lumin-loading.png). | The free plan allows [3 documents per month](https://help.luminpdf.com/en/articles/12853624-key-things-to-know-about-lumin-s-pricing) across downloads, printing and external sharing. |
-| [Xodo](https://xodo.com/pdf-editor) | [The filename appeared](001/xodo-start.png), but the page didn't render and Download stayed disabled. | [1 free file per day](https://xodo.com/pdf-editor#:~:text=You%20can%20edit%20and%20download%20one%20file). Xodo lists advanced text editing as a premium feature. |
-
 [See the user discussion that inspired this test.](https://www.reddit.com/r/pdf/comments/17z3sfh/)
 
 <details>
@@ -70,7 +96,7 @@ I used an AI agent to operate Chrome and inspect the files. The task was to chan
 
 The test PDF uses selectable Helvetica text. I made no payments. I tried each site as a guest first. Canva prompted me to sign in twice when I picked a file. I then used Google sign-in for Canva and Adobe. I did not activate a trial. I didn't test scans, complex layouts or what happens after the free quota.
 
-The middle column of the first image shows crops of the downloaded PDFs rendered by Apple PDFKit. The right column shows the end of the sentence returned by PDFKit, including punctuation. The yellow highlight is mine. PDFKit search and Poppler text extraction agreed on which files contained Friday, although different readers may change the spacing and word order.
+The middle column of the [download comparison](#001-results) shows crops of the downloaded PDFs rendered by Apple PDFKit. The right column shows the end of the sentence returned by PDFKit, including punctuation. The yellow highlight is mine. PDFKit search and Poppler text extraction agreed on which files contained Friday, although different readers may change the spacing and word order.
 
 From the repository root, run this with Poppler installed.
 
