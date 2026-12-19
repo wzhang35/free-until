@@ -8,7 +8,7 @@
 
 I checked 11 Google results for “free PDF editor” and got **5 downloads**. Four were free without signing in. I signed in for Canva. [Save the 8-tool guide](001/results.png).
 
-![All five downloads showed Monday. Sejda, Canva and PDFescape returned Monday only. Canva wrapped the word onto the divider. SimplePDF and iLovePDF overlays returned Friday.Monday. Search the downloaded PDF for the old word before sharing.](001/word-check.png)
+![Are “free” PDF editors really free? I checked 11 Google results to change Friday to Monday. Sejda, PDFescape, SimplePDF and iLovePDF let me download without paying or signing in. I signed in for Canva. All five PDFs showed Monday, but the SimplePDF and iLovePDF overlays left Friday searchable.](001/word-check.png)
 
 ### Can you find Friday?
 
@@ -19,10 +19,10 @@ Download the [SimplePDF version][overlay] and the [Sejda version][direct]. Open 
 | Editor | What I did | Download the PDF |
 | --- | --- | --- |
 | [Sejda](https://www.sejda.com/pdf-editor) | [Edited the original line](001/sejda-edit.png) and [downloaded](001/sejda-download.png). The [upload page](001/sejda-start.png) lists up to 200 pages or 50 MB. | [Monday only][direct] |
-| [Canva](https://www.canva.com/pdf-editor/) | Got a [sign-in prompt](001/canva-signin.png) after [choosing the file](001/canva-start.png). After signing in, I edited the imported text directly. | [Monday only, new line][canva] |
 | [PDFescape](https://www.pdfescape.com/) | Used [Whiteout](001/pdfescape-whiteout.png) on the [old word](001/pdfescape-start.png) and [positioned the new one by hand](001/pdfescape-download.png). [Why Whiteout?](https://support.pdfescape.com/hc/en-us/articles/360026444112-Adding-or-Modifying-Text) | [Monday only][whiteout] |
 | [SimplePDF](https://simplepdf.com/) | Placed [new text with a white background](001/simplepdf-edit.png) over [Friday](001/simplepdf-start.png) using the [background option](https://simplepdf.com/help/faq/how-to-add-background). | [Friday and Monday][overlay] |
 | [iLovePDF](https://www.ilovepdf.com/edit-pdf) | Used [Annotate](001/ilovepdf-before.png) to add [a white box and new text](001/ilovepdf-edit.png), then [downloaded](001/ilovepdf-download.png). The separate [Edit mode kept loading](001/ilovepdf-loading.png). On a retry, its tooltip said “Premium feature.” | [Friday and Monday][annotated] |
+| [Canva](https://www.canva.com/pdf-editor/) | Got a [sign-in prompt](001/canva-signin.png) after [choosing the file](001/canva-start.png). After signing in, I edited the imported text directly. | [Monday only, new line][canva] |
 
 ### What changed after sign-in?
 
