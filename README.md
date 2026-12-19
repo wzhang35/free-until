@@ -2,6 +2,77 @@
 
 **What can you finish for $0?** Real tasks, screenshots and files you can check. [Suggest a test or report a change](https://github.com/wzhang35/free-until/issues/new).
 
+[002 · QR codes](#002) &nbsp;·&nbsp; [001 · PDF editors](#001)
+
+<a name="002"></a>
+
+## 002 · Can a “free” QR code expire after you print it?
+
+**Yes. A QR service can stop forwarding scans when a trial ends.** One [Reddit user in Canada](https://www.reddit.com/r/wedding/comments/1t4npls/qr_codes_on_invites/) reported spending about C$200 to print 150 wedding invitations and about as much again to keep the QR code working.
+
+I checked five Google results for “free QR code generator.” **Two sites gave me a file that stored my URL directly, with no payment or sign-up.**
+
+![Can a free QR code expire? On QR Code Generator by Bitly, tracking on led to sign-up. The provider deactivates dynamic trial codes when the 14-day trial ends. With tracking off I got a direct JPG for $0. Four more sites and their limits are compared below.](002/free-until.png)
+
+**For a fixed link**, I’d use [QRCode Monkey](https://www.qrcode-monkey.com/). Paste the URL, leave **Statistics and Editability** off and click **Create QR Code → Download PNG**. A sign-up ad appeared, but my file downloaded without an account. [Try the PNG](002/monkey.png) · [See both downloads](#002-results)
+
+### What does “free” cover?
+
+| Site | What happened as a guest | What the provider says |
+| --- | --- | --- |
+| [QR Code Generator by Bitly](https://www.qr-code-generator.com/) | **Scan tracking** was [on by default](002/qrcg-on.jpg). I reached [sign-up](002/qrcg-signup.jpg). Switching it [off](002/qrcg-off.jpg) gave me a **$0 JPG**. | [Dynamic trial codes stop forwarding when the 14-day trial ends](https://support.qr-code-generator.com/hc/en-us/articles/7665013224205-I-received-a-message-saying-that-my-QR-Codes-will-be-deactivated-What-does-that-mean). Static codes keep working. |
+| [QR.io](https://qr.io/) | I entered the [same link](002/qrio-link.jpg). **Download QR Code** [asked for an account](002/qrio-prompt.jpg). | [Website URL defaults to dynamic](https://qr.io/types/website-url). After the [7-day trial](https://qr.io/faq), [dynamic codes pause and static codes continue](https://help.qr.io/en/articles/6977506-what-happens-to-my-qr-codes-and-account-when-the-free-trial-expires). |
+| [Flowcode](https://app.flowcode.com/free-qr-code-generator) | **Download** [required registration](002/flow-required.jpg). | [Two free dynamic codes](https://www.flowcode.com/pricing). [500 scans is the analytics limit](https://support.flowcode.com/is-flowcode-qr-free-is-there-a-scan-limit-go-to-flowcode). Scans keep working. |
+| [TEC-IT](https://qrcode.tec-it.com/en/Url) | I stopped at the [usage terms](002/tec-terms.jpg) before generating a code for a public flyer. | [Private, noncommercial use](https://qrcode.tec-it.com/en/Url#TOS). Commercial use needs written approval. |
+| [QRCode Monkey](https://www.qrcode-monkey.com/) | With [statistics off](002/monkey-source.jpg), I got a **$0 PNG** despite the [sign-up ad](002/monkey-ad.jpg). | [Static codes with no scan limit. Commercial use is allowed.](https://www.qrcode-monkey.com/#about) |
+
+**Before printing**, scan the code in the final artwork and check the full address **before opening it**. If it matches the URL you entered, the generator doesn’t have to forward the scan. If it’s different, find out who controls the link and whether it depends on a trial. Your destination still needs to stay online.
+
+**Already printed?** If you control the encoded URL, you can fix the page or redirect it. If the QR service controls it, ask about reactivation. For copies you still have, try [a sticker with a new static code](https://www.reddit.com/r/techsupport/comments/1ez2xam/used_a_free_qr_code_generator_now_the_code_has/). Cover the old code completely and test one copy first.
+
+<a name="002-results"></a>
+
+### 002 · Both settings asked me to sign up. Only one delivered the JPG.
+
+I tried the same URL twice with **Scan tracking** on and twice with it off at [qr-code-generator.com](https://www.qr-code-generator.com/). **All four attempts showed a sign-up prompt.** With tracking on I got no guest download. With it off, the JPG arrived both times, even with [this prompt](002/qrcg-after.jpg) still on screen.
+
+![Side-by-side screenshots of the two sign-up prompts. With tracking on I got no JPG. With tracking off I downloaded the JPG twice without signing up. The actual code is included so you can check the link.](002/scan-tracking.png)
+
+Choose **Website**, turn **Scan tracking** off, leave the design unchanged and click **Download JPG**. Give it a few seconds, then check your Downloads folder. [The site documents this option.](https://support.qr-code-generator.com/hc/en-us/articles/7664248839053-How-can-I-create-a-Static-QR-Code-without-an-account)
+
+| Original download | Dimensions | URL read offline |
+| --- | --- | --- |
+| [QRCode Monkey PNG](002/monkey.png) | 1155 × 1155 | `https://github.com/wzhang35/free-until` |
+| [QR Code Generator JPG](002/qrcg-static.jpg) | 300 × 300 | `https://github.com/wzhang35/free-until` |
+
+<details>
+<summary>How I chose the five sites and checked the files · 20 December 2026</summary>
+
+I used an AI agent to search Google for [free qr code generator](https://www.google.com/search?q=free+qr+code+generator&hl=en&gl=us) in English with US results and personalization on. I took the first five dedicated QR or barcode sites in [my organic results](002/google.jpg), at positions 1, 4, 5, 6 and 8. I skipped ads, the AI overview, two design suites and a browser extension. Rankings vary.
+
+I wanted one fixed website link for a flyer. I entered the repository URL on four sites, left the designs at their defaults and stopped at TEC-IT’s usage terms. I made no payments, registered no accounts and started no trials. I tested guest downloads. The expiry, usage and scan limits above come from the linked providers. I didn’t wait for expiry or exhaust any quotas.
+
+On the second tracking-on attempt I watched for a download for 15 seconds. Neither attempt produced a file. The two tracking-off downloads were byte-for-byte identical. I decoded the downloaded files offline using Apple Core Image and Vision. Both returned the exact URL I entered. I counted only downloaded files. Even the [tracking-on preview](002/qrcg-on.jpg) decoded to the original URL. I didn’t get a file with that setting, so I can’t say what the signed-in download would have contained.
+
+To check both images on macOS with Swift installed, run this from the repository root.
+
+```sh
+swift -e '
+import Foundation
+import CoreImage
+let reader = CIDetector(ofType: CIDetectorTypeQRCode, context: nil)!
+for path in CommandLine.arguments.dropFirst() {
+    let image = CIImage(contentsOf: URL(fileURLWithPath: path))!
+    let links = reader.features(in: image).compactMap { ($0 as? CIQRCodeFeature)?.messageString }
+    print(path, links)
+}
+' 002/monkey.png 002/qrcg-static.jpg
+```
+
+</details>
+
+---
+
 <a name="001"></a>
 <a name="001--can-i-change-one-word-in-a-pdf-for-free"></a>
 
